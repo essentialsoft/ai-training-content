@@ -1,16 +1,13 @@
-Module Title
-Practical Generative AI Skills for the Workplace
+# Practical Generative AI Skills for the Workplace
 
-Difficulty
-Beginner
+**Difficulty** : Beginner
 
-Topics
-AI Safety, AI Tools, Fundamentals, Prompt Engineering, Workflow
+**Topics** : AI Safety, AI Tools, Fundamentals, Prompt Engineering, Workflow
 
-MODULE PAGE METADATA
-CONTENT
+<!-- MODULE PAGE METADATA --> <!-- CONTENT -->
 
-Module Overview
+## Module Overview
+
 This module introduces practical generative AI skills for everyday work. Learners explore how AI tools can improve productivity, how to write clear prompts, and how to evaluate risks such as bias, inaccurate output, privacy concerns, and security issues. These skills support ESI employees across roles by helping them select appropriate AI use cases, maintain human oversight, and integrate responsible AI practices into workflows and the AI-powered software development cycle.
 
 Learning Objectives
