@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # FastAPI Backend APIs With Auth, Databases, and Deployment
 
 **Difficulty** : Intermediate
