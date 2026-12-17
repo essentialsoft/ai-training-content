@@ -21,10 +21,6 @@ This module builds practical leadership skills for team leads and managers who g
 
 ## Start the Course
 
-### Request License
-
-Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
-
 ### Leadership: Practical Leadership Skills  
 **Instructor**: Chris Croft  
 **Duration**: 3.2 hours  
@@ -33,3 +29,7 @@ Don't have a license to access one of the training courses in the module? We hav
 Learn practical leadership techniques for managing and motivating teams. The course covers what makes an effective leader, communication habits, motivation frameworks, and leadership style choices. You’ll practice delegation methods, balancing control with empowerment, and routines for planning ahead. Finish with tools you can apply immediately in real workplace situations.
 
 Access course via [Udemy](https://www.udemy.com/course/practical-leadership/)  
+
+## Request License
+
+Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
