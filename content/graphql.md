@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # GraphQL Development With Spring Boot and React
 
 **Difficulty** : Intermediate
