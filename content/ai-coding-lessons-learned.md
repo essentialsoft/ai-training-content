@@ -19,8 +19,8 @@ This module explores how AI coding tools like Cursor, Bolt, and Lovable shift th
 
 ### What 6 Months of AI Coding Did to My Development Team
 
-**Instructor**: Axel Molist
-**Duration**: 12 minutes
+**Instructor**: Axel Molist  
+**Duration**: 12 minutes  
 **Last Updated**: April 2026
 
 This session targets engineering leaders and developers, covering how AI tools like Cursor and Bolt transform team workflows. It details the experiences of a 20-person development team over six months, highlighting shifted bottlenecks and evolving skill requirements. The outcome is a clear understanding of modern AI-assisted software building strategies.
