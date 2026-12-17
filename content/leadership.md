@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # Practical Leadership for Engineering Teams
 
 **Difficulty** :  Beginner
