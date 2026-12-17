@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # Claude Code: Agentic AI for Developer Workflows
 
 **Difficulty** : Intermediate
