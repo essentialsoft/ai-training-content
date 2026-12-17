@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # React and Next.js Fullstack Development With Redux
 
 **Difficulty** : Intermediate
