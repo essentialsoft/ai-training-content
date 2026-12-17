@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # Modern Databases: Neo4j, Elasticsearch, and AWS Managed Services
 
 **Difficulty** : Intermediate
