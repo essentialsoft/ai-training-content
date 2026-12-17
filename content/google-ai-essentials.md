@@ -4,8 +4,6 @@
 
 **Topics** : AI Safety, AI Tools, Fundamentals, Prompt Engineering, Workflow
 
-<!-- MODULE PAGE METADATA --> <!-- CONTENT -->
-
 ## Module Overview
 
 This module introduces practical generative AI skills for everyday work. Learners explore how AI tools can improve productivity, how to write clear prompts, and how to evaluate risks such as bias, inaccurate output, privacy concerns, and security issues. These skills support ESI employees across roles by helping them select appropriate AI use cases, maintain human oversight, and integrate responsible AI practices into workflows and the AI-powered software development cycle.
