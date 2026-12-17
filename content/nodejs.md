@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # Node.js Backend Development With Express, REST, GraphQL, and Deno
 
 **Difficulty** : Intermediate

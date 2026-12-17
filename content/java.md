@@ -1,13 +1,8 @@
-<!--  Module Title -->
 # Java and Spring Boot Development for Production Backend Services
 
 **Difficulty** : Intermediate
 
 **Topics** : Backend, Database, Framework, Testing, DevOps
-
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
 
 ## Module Overview
 This module builds end-to-end backend skills with Java and the Spring ecosystem. You’ll start with core Java and Object-oriented Programming fundamentals, then learn Spring Boot patterns for building secure, database-backed services. These skills support ESI delivery by improving code quality, testability, and service readiness across implementation, review, and release workflows.

@@ -1,13 +1,8 @@
-<!--  Module Title -->
 # React and Next.js Fullstack Development With Redux
 
 **Difficulty** : Intermediate
 
 **Topics** : Backend, Framework, Frontend
-
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
 
 ## Module Overview
 This module builds practical skills for modern React and Next.js development, from core React patterns to fullstack rendering, routing, data fetching, and state management with Redux. You’ll learn how to build production-ready UIs and workflows that pair well with ESI’s AI-powered development cycle, where engineers use AI assistants to accelerate component scaffolding, refactoring, testing, and code reviews.

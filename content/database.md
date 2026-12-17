@@ -1,13 +1,8 @@
-<!--  Module Title -->
 # Modern Databases: Neo4j, Elasticsearch, and AWS Managed Services
 
 **Difficulty** : Intermediate
 
 **Topics** : Backend, Database, DevOps, System Design
-
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
 
 ## Module Overview
 This module builds practical skills for choosing and operating modern data stores. You will learn graph modeling with Neo4j and Cypher, search and analytics with Elasticsearch, and managed AWS database services like RDS, Aurora, and DynamoDB. These capabilities support ESI teams by improving data architecture decisions, enabling faster feature delivery, and strengthening reliability through repeatable deployment and operations practices.

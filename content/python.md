@@ -1,13 +1,8 @@
-<!--  Module Title -->
 # Python Project Bootcamp For Automation, Web Apps, and Data
 
 **Difficulty** : Beginner
 
 **Topics** :  Backend, Database, Framework
-
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
 
 ## Module Overview
 This module builds Python skills through daily, project-based practice. You will learn core Python, debugging, and clean coding habits, then apply them to automation, web apps, APIs, and data workflows. The focus on shipping small projects aligns with ESI’s development cycle by strengthening implementation speed, test-ready code, and iterative delivery across engineering roles.

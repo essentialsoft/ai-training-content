@@ -1,13 +1,8 @@
-<!--  Module Title -->
 # TypeScript For Safer Frontend and Backend Development
 
 **Difficulty** : Beginner
 
 **Topics** : Frontend
-
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
 
 ## Module Overview
 This module helps engineers use TypeScript to write safer, more maintainable JavaScript for both frontend and backend work. You’ll learn core types, generics, advanced type features, and practical workflows with the compiler and configuration. These skills support ESI delivery by reducing runtime bugs, improving code review quality, and making AI-assisted refactoring and test generation more reliable.

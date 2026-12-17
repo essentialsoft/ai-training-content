@@ -1,13 +1,8 @@
-<!--  Module Title -->
 # Full-Stack Web Development Bootcamp Essentials
 
 **Difficulty** : Beginner
 
 **Topics** : Backend, Database, Framework, Frontend
-
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
 
 ## Module Overview
 This module introduces end-to-end web development, from building responsive frontend UIs to creating backend APIs and working with databases. You’ll practice core web technologies and modern frameworks, then connect the pieces into real applications. The skills map directly to ESI roles that ship AI-assisted features—scoping requirements, building interfaces, integrating services, and iterating quickly with AI-powered coding and testing workflows.

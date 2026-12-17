@@ -1,13 +1,8 @@
-<!--  Module Title -->
 # FastAPI Backend APIs With Auth, Databases, and Deployment
 
 **Difficulty** : Intermediate
 
 **Topics** : Backend, Database, DevOps, Framework, Testing 
-
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
 
 ## Module Overview
 This module teaches you to build production-ready REST APIs and a full stack app with FastAPI. You will cover routing, request/response validation, authentication and authorization, database design with relationships, and deployment practices. These skills support ESI engineers delivering reliable services by improving API consistency, testability, and operational readiness across build, review, and release workflows.
