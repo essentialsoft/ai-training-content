@@ -5,10 +5,6 @@
 
 **Topics** : Backend, Database, Framework, Frontend
 
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
-
 ## Module Overview
 This module teaches GraphQL across the stack, pairing a Spring Boot backend with a React client. You’ll learn schema design, queries, and mutations, then apply resolvers and client-side data workflows to build flexible APIs and UIs. These skills support ESI teams by reducing over-fetching, improving API consistency, and speeding up iteration during implementation and code review.
 
