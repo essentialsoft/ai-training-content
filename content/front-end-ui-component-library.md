@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # UI Styling With MUI Customization and Tailwind CSS
 
 **Difficulty** : Intermediate
