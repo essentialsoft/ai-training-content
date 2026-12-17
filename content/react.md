@@ -3,7 +3,7 @@
 
 **Difficulty** : Intermediate
 
-**Topics** : Frontend, Backend, Framework
+**Topics** : Backend, Framework, Frontend
 
 <!--  MODULE PAGE METADATA -->
 
@@ -20,10 +20,6 @@ This module builds practical skills for modern React and Next.js development, fr
 - Evaluate testing approaches to improve confidence in React code changes.
 
 ## Start the Course
-
-### Request License
-
-Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
 
 ### React - The Complete Guide (incl. Next.js, Redux)  
 **Instructor**: Academind by Maximilian Schwarzmüller, Maximilian Schwarzmüller  
@@ -42,3 +38,7 @@ Access course via [Udemy](https://www.udemy.com/course/react-the-complete-guide-
 Master Next.js by building fullstack React apps with both the App Router and Pages Router. Learn routing, rendering, data fetching, server actions, caching, and performance optimizations for SEO-ready apps. Practice with hands-on projects that mirror real production patterns and deployment considerations.
 
 Access course via [Udemy](https://www.udemy.com/course/nextjs-react-the-complete-guide/)  
+
+## Request License
+
+Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
