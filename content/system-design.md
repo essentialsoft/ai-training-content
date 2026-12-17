@@ -5,10 +5,6 @@
 
 **Topics** : System Design
 
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
-
 ## Module Overview
 This module strengthens core software design and system architecture skills used to build scalable, maintainable systems. You’ll start with SOLID principles for clean, flexible code, then learn how architects define requirements, APIs, and high-level components for large-scale systems. You’ll also practice modern system design patterns and interview-style case studies that mirror real ESI design reviews and technical planning.
 
