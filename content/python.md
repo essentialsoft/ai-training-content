@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # Python Project Bootcamp For Automation, Web Apps, and Data
 
 **Difficulty** : Beginner
