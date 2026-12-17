@@ -5,10 +5,6 @@
 
 **Topics** : Framework, Frontend
 
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
-
 ## Module Overview
 This module builds practical UI styling skills using two popular approaches: Material UI (MUI)'s component-driven system and Tailwind’s utility-first CSS. You’ll learn how to customize MUI components with themes and styling APIs, then apply Tailwind to build responsive layouts, dark mode, and animations. These skills support ESI teams shipping consistent, reusable UI faster across product surfaces.
 
