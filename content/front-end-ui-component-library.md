@@ -3,14 +3,14 @@
 
 **Difficulty** : Intermediate
 
-**Topics** : Frontend, Framework
+**Topics** : Framework, Frontend
 
 <!--  MODULE PAGE METADATA -->
 
 <!-- CONTENT -->
 
 ## Module Overview
-This module builds practical UI styling skills using two popular approaches: MUI’s component-driven system and Tailwind’s utility-first CSS. You’ll learn how to customize MUI components with themes and styling APIs, then apply Tailwind to build responsive layouts, dark mode, and animations. These skills support ESI teams shipping consistent, reusable UI faster across product surfaces.
+This module builds practical UI styling skills using two popular approaches: Material UI (MUI)'s component-driven system and Tailwind’s utility-first CSS. You’ll learn how to customize MUI components with themes and styling APIs, then apply Tailwind to build responsive layouts, dark mode, and animations. These skills support ESI teams shipping consistent, reusable UI faster across product surfaces.
 
 ## Learning Objectives
 - Explain when to use component library theming versus utility-first styling.
@@ -19,10 +19,6 @@ This module builds practical UI styling skills using two popular approaches: MUI
 - Optimize UI development speed by standardizing patterns and reusable styling primitives.
 
 ## Start the Course
-
-### Request License
-
-Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
 
 ### Mastering MUI (Material UI): Component Customization [2024]  
 **Instructor**: Mastering MUI, Zachary Reece  
@@ -33,7 +29,7 @@ Learn how to use and deeply customize Material UI components in React. You’ll 
 
 Access course via [Udemy](https://www.udemy.com/course/mastering-mui-component-customization/)  
 
-### Tailwind CSS V4 (+ React) - The beginner guide  
+### Tailwind CSS V4 (+ React) - The Beginner Guide  
 **Instructor**: Robin Lebhar  
 **Duration**: 4.5 hours  
 **Last Updated**: October 2025
@@ -41,3 +37,7 @@ Access course via [Udemy](https://www.udemy.com/course/mastering-mui-component-c
 Learn Tailwind CSS fundamentals through a hands-on React project. You’ll practice core utilities, flex/grid layouts, responsive design, states, dark mode, animations, and theme configuration with `tailwind.config`. The course ends with deployment, helping you ship a modern, responsive UI quickly and confidently using utility-first patterns.
 
 Access course via [Udemy](https://www.udemy.com/course/tailwind-css-the-beginner-guide/)  
+
+## Request License
+
+Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.

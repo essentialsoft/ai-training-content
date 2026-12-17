@@ -3,7 +3,7 @@
 
 **Difficulty** : Intermediate
 
-**Topics** : Frontend, Backend, Database, Framework
+**Topics** : Backend, Database, Framework, Frontend
 
 <!--  MODULE PAGE METADATA -->
 
@@ -20,10 +20,6 @@ This module teaches GraphQL across the stack, pairing a Spring Boot backend with
 - Evaluate when GraphQL fits better than REST for evolving product requirements.
 
 ## Start the Course
-
-### Request License
-
-Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
 
 ### GraphQL API with Java Spring Boot & Spring Framework  
 **Instructor**: Infybuzz Learning  
@@ -42,3 +38,7 @@ Access course via [Udemy](https://www.udemy.com/course/graphql-with-java-spring-
 Build real applications by connecting a GraphQL server to a React client. You’ll learn core schema design, relationships, and mutations, then implement client-side data fetching and updates with a GraphQL client workflow. The course emphasizes practical patterns for flexible data access, caching behavior, and end-to-end app structure.
 
 Access course via [Udemy](https://www.udemy.com/course/graphql-with-react-course/)  
+
+## Request License
+
+Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.

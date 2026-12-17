@@ -3,7 +3,7 @@
 
 **Difficulty** : Intermediate
 
-**Topics** : Backend, Database, Framework, Testing, DevOps
+**Topics** : Backend, Database, DevOps, Framework, Testing 
 
 <!--  MODULE PAGE METADATA -->
 
@@ -21,10 +21,6 @@ This module teaches you to build production-ready REST APIs and a full stack app
 
 ## Start the Course
 
-### Request License
-
-Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
-
 ### FastAPI - The Complete Course 2026 (Beginner + Advanced)  
 **Instructor**: Eric Roby (Engineer; BS Computer Science; MS Quantitative Finance), Chad Darby (Oracle & IBM Java Certified; BS Computer Science)  
 **Duration**: 21.5 hours  
@@ -33,3 +29,7 @@ Don't have a license to access one of the training courses in the module? We hav
 Learn FastAPI end to end by building REST APIs and a full stack application. You’ll cover core FastAPI features, request handling, validation, and docs, then add authentication with bcrypt and JSON Web Token. The course includes database modeling and relationships, plus practical deployment steps so you can ship production-ready APIs.
 
 Access course via [Udemy](https://www.udemy.com/course/fastapi-the-complete-course/)  
+
+## Request License
+
+Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
