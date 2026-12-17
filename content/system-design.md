@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # Software Design Principles and Large-Scale System Architecture
 
 **Difficulty** :  Intermediate
