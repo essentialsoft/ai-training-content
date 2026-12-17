@@ -3,7 +3,7 @@
 
 **Difficulty** : Intermediate
 
-**Topics** : Backend, Database, Framework, Testing, DevOps
+**Topics** : Backend, Database, DevOps, Framework, Testing
 
 <!--  MODULE PAGE METADATA -->
 
@@ -21,10 +21,6 @@ This module teaches practical Node.js backend development from fundamentals thro
 
 ## Start the Course
 
-### Request License
-
-Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
-
 ### NodeJS - The Complete Guide (MVC, REST APIs, GraphQL, Deno)  
 **Instructor**: Academind by Maximilian Schwarzmüller, Maximilian Schwarzmüller  
 **Duration**: 40.5 hours  
@@ -33,3 +29,7 @@ Don't have a license to access one of the training courses in the module? We hav
 Learn Node.js by building real apps and APIs, from fundamentals to advanced topics. You’ll work with Express, Model-View-Controller, server-side rendering, REST, GraphQL, authentication, and common backend features like validation, file uploads, and payments. The course also covers SQL and MongoDB integrations, automated testing, deployment, TypeScript basics, and an introduction to Deno.
 
 Access course via [Udemy](https://www.udemy.com/course/nodejs-the-complete-guide/)  
+
+## Request License
+
+Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
