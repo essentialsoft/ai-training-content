@@ -3,7 +3,7 @@
 
 **Difficulty** : Intermediate
 
-**Topics** : Backend, Database, System Design, DevOps
+**Topics** : Backend, Database, DevOps, System Design
 
 <!--  MODULE PAGE METADATA -->
 
