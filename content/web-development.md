@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # Full-Stack Web Development Bootcamp Essentials
 
 **Difficulty** : Beginner
