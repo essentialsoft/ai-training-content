@@ -5,10 +5,6 @@
 
 **Topics** : Fundamentals
 
-<!--  MODULE PAGE METADATA -->
-
-<!-- CONTENT -->
-
 ## Module Overview
 This module builds practical leadership skills for team leads and managers who guide delivery work. You’ll learn how to motivate people, choose the right leadership style, delegate effectively, and plan ahead while maintaining a healthy work-life balance. These skills strengthen ESI execution by improving team communication, ownership, and decision-making during planning, implementation, and review.
 
