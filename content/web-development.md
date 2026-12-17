@@ -3,7 +3,7 @@
 
 **Difficulty** : Beginner
 
-**Topics** : Frontend, Backend, Database, Framework
+**Topics** : Backend, Database, Framework, Frontend
 
 <!--  MODULE PAGE METADATA -->
 
@@ -21,15 +21,15 @@ This module introduces end-to-end web development, from building responsive fron
 
 ## Start the Course
 
-### Request License
-
-Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
-
 ### The Complete Full-Stack Web Development Bootcamp
 **Instructor**: Dr. Angela Yu, Developer and Lead Instructor  
-**Duration**: 61.9 hours  
+**Duration**: 61 hours  
 **Last Updated**: November 2025
 
 A comprehensive, project-based bootcamp for beginners and early-career developers. It covers HTML, CSS, JavaScript, React, Node.js, APIs, and PostgreSQL, plus modern tooling and best practices. Learners build portfolio-ready projects and gain the skills to design, build, and deploy full-stack web apps in real workflows.
 
 Access course via [Udemy](https://www.udemy.com/course/the-complete-web-development-bootcamp/)  
+
+## Request License
+
+Don't have a license to access one of the training courses in the module? We have limited enterprise licenses available for Udemy, Pluralsight, and Coursera. Visit our [Training Resources](https://academy.essential-soft.ai/training-resources) page to request a license.
