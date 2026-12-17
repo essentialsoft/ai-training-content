@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # Java and Spring Boot Development for Production Backend Services
 
 **Difficulty** : Intermediate
