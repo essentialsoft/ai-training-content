@@ -1,28 +1,28 @@
 [
   {
-    "id": 30,
-    "title": "Lessons Learned: 6 Months of AI Coding",
-    "description": "This module explores how AI coding tools like Cursor, Bolt, and Lovable shift the traditional bottlenecks in software development.",
-    "icon": "BookOpen",
-    "color": "from-blue-500 to-cyan-500",
-    "difficulty": "Intermediate",
-    "topics": ["AI in Software Development", "Workflow"],
-    "module_path": "/content/ai-coding-lessons-learned"
+    "id": 1,
+    "title": "Agentic AI Engineering and Multi-Agent Automation",
+    "description": "Build Agentic AI system, multi-agent orchestration, and autonomous task execution.",
+    "icon": "ZapIcon",
+    "color": "from-purple-500 to-blue-500",
+    "difficulty": "Advanced",
+    "topics": ["AI Frameworks", "AI Tools", "Agents", "Workflow", "Fundamentals", "MCP", "AI in Software Development"],
+    "module_path": "/content/agentic-ai-course"
   },
   {
-    "id": 22,
-    "title": "AWS DevOps Engineer Professional Certification Preparation",
-    "description": "Prepare for the AWS Certified DevOps Engineer exam with these courses and practice exam.",
+    "id": 2,
+    "title": "AWS AI Practitioner Certification Preparation",
+    "description": "Prepare for the AWS Certified AI Practitioner (AIF-CO1) certification with these courses and practice exam.",
     "icon": "Trophy",
-    "color": "from-blue-500 to-cyan-500",
-    "difficulty": "Advanced",
-    "topics": ["Workflow", "Testing", "Documentation"],
-    "module_path": "/content/aws-devops-certificate"
+    "color": "from-purple-500 to-blue-500",
+    "difficulty": "Beginner",
+    "topics": ["Fundamentals", "Documentation", "Workflow"],
+    "module_path": "/content/aws-ai-practitioner"
   },
     {
-    "id": 26,
+    "id": 3,
     "title": "AWS Data Engineer Associate Certification Preparation",
-    "description": "This module provides a targeted pathway to prepare for the AWS Certified Data Engineer – Associate certification (DEA-C01).",
+    "description": "Prepare for the AWS Certified Data Engineer – Associate certification (DEA-C01) with these courses and practice exam.",
     "icon": "Trophy",
     "color": "from-purple-500 to-blue-500",
     "difficulty": "Intermediate",
@@ -30,29 +30,19 @@
     "module_path": "/content/aws-certified-data-engineer"
   },
   {
-    "id": 27,
-    "title": "AWS Solutions Architect Certification Preparation",
-    "description": "This module prepares you for the AWS Certified Solutions Architect – Associate (SAA‑C03) certification.",
+    "id": 4,
+    "title": "AWS DevOps Engineer Professional Certification Preparation",
+    "description": "Prepare for the AWS Certified DevOps Engineer (DOP-C02) exam with these courses and practice exam.",
     "icon": "Trophy",
-    "color": "from-purple-500 to-blue-500",
-    "difficulty": "Intermediate",
-    "topics": ["Fundamentals", "Documentation", "Workflow"],
-    "module_path": "/content/aws-certified-solutions-architect"
-  },
-  {
-    "id": 28,
-    "title": "AWS AI Practioner Certification Preparation",
-    "description": "This module guides learners through the core concepts and AWS services needed for the AWS Certified AI Practitioner (AIF-C01) certification.",
-    "icon": "Trophy",
-    "color": "from-purple-500 to-blue-500",
-    "difficulty": "Beginner",
-    "topics": ["Fundamentals", "Documentation", "Workflow"],
-    "module_path": "/content/aws-ai-practitioner"
+    "color": "from-blue-500 to-cyan-500",
+    "difficulty": "Advanced",
+    "topics": ["Workflow", "Testing", "Documentation"],
+    "module_path": "/content/aws-devops-certificate"
   },
   {
     "id": 29,
     "title": "AWS Generative AI Developer Certification Preparation",
-    "description": "This module prepares experienced cloud developers and technical leads for the AWS Certified Generative AI Developer – Professional (AIP-C01) exam.",
+    "description": "Prepare for the AWS Certified Generative AI Developer - Professional (AIP-C01) exam with these courses and practice exam.",
     "icon": "Trophy",
     "color": "from-purple-500 to-blue-500",
     "difficulty": "Beginner",
@@ -60,87 +50,17 @@
     "module_path": "/content/aws-certified-genai-pro"
   },
   {
-    "id": 1,
-    "title": "Generative AI Fundamentals for Developers",
-    "description": "Master transformers, diffusion models, and why they matter in everyday coding.",
-    "icon": "BookOpen",
-    "color": "from-blue-500 to-cyan-500",
-    "difficulty": "Beginner",
-    "topics": ["Fundamentals", "AI Tools", "Prompt Engineering", "AI in Software Development", "RAG"],
-    "module_path": "/content/fundamentals"
-  },
-  {
-    "id": 8,
-    "title": "Introduction to AI powered IDEs",
-    "description": "AI-assisted navigation, inline chat, context windows for large codebases.",
-    "icon": "MousePointer",
-    "color": "from-teal-500 to-cyan-500",
-    "difficulty": "Beginner",
-    "topics": ["AI Tools","IDE","Copilot","AI in Software Development","Prompt Engineering","Workflow","Testing","Documentation"],
-    "module_path": "/content/introduction-to-ai-powered-ides"
-  },
-  {
-    "id": 3,
-    "title": "Introduction to Prompt Engineering",
-    "description": "Prompt engineering bootcamp: design prompts, strategies, evaluations, integrated into SDLC.",
-    "icon": "MessageSquare",
-    "color": "from-green-500 to-emerald-500",
-    "difficulty": "Beginner",
-    "topics": ["Prompt Engineering", "Fundamentals", "AI Tools", "AI in Software Development", "Workflow"],
-     "module_path": "/content/prompt-engineering"
-  },
-  {
-    "id": 21,
-    "title": "Generative AI in AWS",
-    "description": "Build Generative AI Systems with AWS: An Introduction to Bedrock, AgentCore, SageMaker and more",
-    "icon": "ZapIcon",
-    "color": "from-gold-500 to-yellow-500 via-amber-500",
-    "difficulty": "Intermediate",
-    "topics": ["AI Frameworks", "AI Tools", "Agents", "Bedrock", "AgentCore", "Workflow", "SageMaker", "Machine Learning", "Fundamentals"],
-    "module_path": "/content/genai-in-aws"
-  },
-   {
-    "id": 14,
-    "title": "Introduction to Retrieval-Augmented Generation",
-    "description": "RAG training: design, build, evaluate systems; apply patterns, labs, deployment.",
-    "icon": "Search",
-    "color": "from-cyan-500 to-blue-500",
-    "difficulty": "Intermediate",
-    "topics": ["RAG", "AI Frameworks", "AI Tools", "AI in Software Development", "Fundamentals", "Workflow", "Prompt Engineering", "Multimodal"],
-    "module_path": "/content/rag"
-  },
-   {
-    "id": 20,
-    "title": "Model Context Protocol (MCP)",
-    "description": "MCP Deep Dive, workflows, and secure integration for AI agents.",
-    "icon": "ZapIcon",
-    "color": "from-gold-500 to-yellow-500 via-amber-500",
-    "difficulty": "Intermediate",
-    "topics": ["AI Frameworks", "AI Tools", "Agents", "MCP", "Protocol", "Workflow"],
-    "module_path": "/content/mcp"
-  },
-  {
-    "id": 22,
-    "title": "Agentic AI and workflow",
-    "description": "Build Agentic AI system, multi-agent orchestration, and autonomous task execution",
-    "icon": "ZapIcon",
+    "id": 5,
+    "title": "AWS Solutions Architect Certification Preparation",
+    "description": "Prepare for the AWS Certified Solutions Architect – Associate (SAA‑C03) certification with these courses and practice exam.",
+    "icon": "Trophy",
     "color": "from-purple-500 to-blue-500",
-    "difficulty": "Advanced",
-    "topics": ["AI Frameworks", "AI Tools", "Agents","Workflow","Fundamentals","MCP","AI in Software Development"],
-    "module_path": "/content/agentic-ai-course"
+    "difficulty": "Intermediate",
+    "topics": ["Fundamentals", "Documentation", "Workflow"],
+    "module_path": "/content/aws-certified-solutions-architect"
   },
   {
-    "id": 25,
-    "title": "Introduction to LLM Engineering",
-    "description": "Learn LLM production engineering: ingestion, retrieval, orchestration, evaluation, monitoring, and safety in scalable systems.",
-    "icon": "ZapIcon",
-    "color": "from-purple-500 to-blue-500",
-    "difficulty": "Advanced",
-    "topics": ["AI Frameworks","AI Safety","AI Tools", "AI in Software Development","Agents", "RAG", "Testing", "Workflow"],
-    "module_path": "/content/introduction-to-llm-engineering"
-  },
-  {
-    "id": 30,
+    "id": 6,
     "title": "Claude Code: Agentic AI for Developer Workflows",
     "description": "Learn to use Claude Code for context-aware code generation, multi-agent workflows, automation, GitHub integration, and command-line AI tooling.",
     "icon": "ZapIcon",
@@ -150,26 +70,7 @@
     "module_path": "/content/claude-code"
   },
   {
-    "id": 31,
-    "title": "Modern Databases: Neo4j, Elasticsearch, and AWS Managed Services",
-    "description": "Build practical skills for choosing and operating graph, search, relational, and NoSQL data stores.",
-    "icon": "BookOpen",
-    "color": "from-blue-500 to-cyan-500",
-    "difficulty": "Intermediate",
-    "topics": ["Backend", "Database", "System Design", "DevOps"],
-    "module_path": "/content/database"
-  },
-  {
-    "id": 32,
-    "title": "Frontend Developer Roadmap",
-    "description": "Follow a structured path from web development foundations through modern frontend frameworks and full-stack integration.",
-    "icon": "MousePointer",
-    "color": "from-teal-500 to-cyan-500",
-    "difficulty": "Beginner",
-    "topics": ["Frontend", "Backend", "Workflow"]
-  },
-  {
-    "id": 33,
+    "id": 7,
     "title": "FastAPI Backend APIs With Auth, Databases, and Deployment",
     "description": "Build production-ready REST APIs and full-stack applications with FastAPI, authentication, databases, testing, and deployment.",
     "icon": "BookOpen",
@@ -178,18 +79,47 @@
     "topics": ["Backend", "Database", "Framework", "Testing", "DevOps"],
     "module_path": "/content/fastapi"
   },
-  {
-    "id": 34,
-    "title": "UI Styling With MUI Customization and Tailwind CSS",
-    "description": "Build practical UI styling skills with MUI's component-driven system and Tailwind's utility-first CSS.",
+    {
+    "id": 8,
+    "title": "Frontend Developer Roadmap",
+    "description": "Follow a structured path from web development foundations through modern frontend frameworks and full-stack integration.",
     "icon": "MousePointer",
     "color": "from-teal-500 to-cyan-500",
-    "difficulty": "Intermediate",
-    "topics": ["Frontend", "Framework"],
-    "module_path": "/content/front-end-ui-component-library"
+    "difficulty": "Beginner",
+    "topics": ["Frontend", "Backend", "Workflow"]
+  },
+{
+    "id": 9,
+    "title": "Full-Stack Web Development Bootcamp Essentials",
+    "description": "Learn end-to-end web development by building responsive interfaces, backend APIs, and database-backed applications.",
+    "icon": "BookOpen",
+    "color": "from-green-500 to-emerald-500",
+    "difficulty": "Beginner",
+    "topics": ["Frontend", "Backend", "Database", "Framework"],
+    "module_path": "/content/web-development"
   },
   {
-    "id": 35,
+    "id": 10,
+    "title": "Generative AI Fundamentals for Developers",
+    "description": "Master transformers, diffusion models, and why they matter in everyday coding.",
+    "icon": "BookOpen",
+    "color": "from-blue-500 to-cyan-500",
+    "difficulty": "Beginner",
+    "topics": ["Fundamentals", "AI Tools", "Prompt Engineering", "AI in Software Development", "RAG"],
+    "module_path": "/content/fundamentals"
+  },
+  {
+    "id": 11,
+    "title": "Generative AI in AWS",
+    "description": "Build Generative AI Systems with AWS: An Introduction to Bedrock, AgentCore, SageMaker and more.",
+    "icon": "ZapIcon",
+    "color": "from-gold-500 to-yellow-500 via-amber-500",
+    "difficulty": "Intermediate",
+    "topics": ["AI Frameworks", "AI Tools", "Agents", "Bedrock", "AgentCore", "Workflow", "SageMaker", "Machine Learning", "Fundamentals"],
+    "module_path": "/content/genai-in-aws"
+  },
+  {
+    "id": 12,
     "title": "GraphQL Development With Spring Boot and React",
     "description": "Learn GraphQL schema design, queries, mutations, resolvers, and client-side data workflows with Spring Boot and React.",
     "icon": "BookOpen",
@@ -199,7 +129,47 @@
     "module_path": "/content/graphql"
   },
   {
-    "id": 36,
+    "id": 13,
+    "title": "Introduction to AI powered IDEs",
+    "description": "Explore AI-assisted navigation, inline chat, context windows for large codebases.",
+    "icon": "MousePointer",
+    "color": "from-teal-500 to-cyan-500",
+    "difficulty": "Beginner",
+    "topics": ["AI Tools", "IDE", "Copilot", "AI in Software Development", "Prompt Engineering", "Workflow", "Testing", "Documentation"],
+    "module_path": "/content/introduction-to-ai-powered-ides"
+  },
+  {
+    "id": 14,
+    "title": "Introduction to LLM Engineering",
+    "description": "Learn LLM production engineering: ingestion, retrieval, orchestration, evaluation, monitoring, and safety in scalable systems.",
+    "icon": "ZapIcon",
+    "color": "from-purple-500 to-blue-500",
+    "difficulty": "Advanced",
+    "topics": ["AI Frameworks", "AI Safety", "AI Tools", "AI in Software Development", "Agents", "RAG", "Testing", "Workflow"],
+    "module_path": "/content/introduction-to-llm-engineering"
+  },
+  {
+    "id": 15,
+    "title": "Introduction to Prompt Engineering",
+    "description": "Learn the patterns, context strategies, and evaluations techniques to engineer prompts and integrate into SDLC.",
+    "icon": "MessageSquare",
+    "color": "from-green-500 to-emerald-500",
+    "difficulty": "Beginner",
+    "topics": ["Prompt Engineering", "Fundamentals", "AI Tools", "AI in Software Development", "Workflow"],
+    "module_path": "/content/prompt-engineering"
+  },
+  {
+    "id": 16,
+    "title": "Introduction to Retrieval-Augmented Generation (RAG)",
+    "description": "Learn to design, build, and evaluate Retrieval-Augmented Generation (RAG) systems for real products.",
+    "icon": "Search",
+    "color": "from-cyan-500 to-blue-500",
+    "difficulty": "Intermediate",
+    "topics": ["RAG", "AI Frameworks", "AI Tools", "AI in Software Development", "Fundamentals", "Workflow", "Prompt Engineering", "Multimodal"],
+    "module_path": "/content/rag"
+  },
+  {
+    "id": 17,
     "title": "Java and Spring Boot Development for Production Backend Services",
     "description": "Build end-to-end backend skills with core Java and the Spring ecosystem for secure, database-backed services.",
     "icon": "BookOpen",
@@ -209,17 +179,37 @@
     "module_path": "/content/java"
   },
   {
-    "id": 37,
-    "title": "Practical Leadership for Engineering Teams",
-    "description": "Develop practical leadership skills for motivating teams, delegating effectively, planning ahead, and improving engineering delivery.",
+    "id": 18,
+    "title": "Lessons Learned: 6 Months of AI Coding",
+    "description": "Explore how AI coding tools like Cursor, Bolt, and Lovable shift the traditional bottlenecks in software development.",
     "icon": "BookOpen",
-    "color": "from-purple-500 to-blue-500",
-    "difficulty": "Beginner",
-    "topics": ["Fundamentals"],
-    "module_path": "/content/leadership"
+    "color": "from-blue-500 to-cyan-500",
+    "difficulty": "Intermediate",
+    "topics": ["AI in Software Development", "Workflow"],
+    "module_path": "/content/ai-coding-lessons-learned"
+  },
+   {
+    "id": 19,
+    "title": "Mastering Model Context Protocol (MCP)",
+    "description": "Learn MCP fundamentals, workflows, and secure integration for AI agents.",
+    "icon": "ZapIcon",
+    "color": "from-gold-500 to-yellow-500 via-amber-500",
+    "difficulty": "Intermediate",
+    "topics": ["AI Frameworks", "AI Tools", "Agents", "MCP", "Protocol", "Workflow"],
+    "module_path": "/content/mcp"
   },
   {
-    "id": 38,
+    "id": 20,
+    "title": "Modern Databases: Neo4j, Elasticsearch, and AWS Managed Services",
+    "description": "Build practical skills for choosing and operating graph, search, relational, and NoSQL data stores.",
+    "icon": "BookOpen",
+    "color": "from-blue-500 to-cyan-500",
+    "difficulty": "Intermediate",
+    "topics": ["Backend", "Database", "System Design", "DevOps"],
+    "module_path": "/content/database"
+  },
+{
+    "id": 21,
     "title": "Node.js Backend Development With Express, REST, GraphQL, and Deno",
     "description": "Learn practical Node.js backend development from fundamentals through production patterns with Express, databases, GraphQL, and Deno.",
     "icon": "BookOpen",
@@ -228,8 +218,28 @@
     "topics": ["Backend", "Database", "Framework", "Testing", "DevOps"],
     "module_path": "/content/nodejs"
   },
+ {
+    "id": 22,
+    "title": "Practical Generative AI Skills for the Workplace",
+    "description": "Develop foundational skills for integrating AI and Google AI tools into your everyday workflow",
+    "icon": "BookOpen",
+    "color": "from-purple-500 to-blue-500",
+    "difficulty": "Beginner",
+    "topics": ["AI Safety", "AI Tools", "Fundamentals", "Prompt Engineering", "Worfklow"],
+    "module_path": "/content/google-ai-essentials"
+  },
   {
-    "id": 39,
+    "id": 23,
+    "title": "Practical Leadership for Engineering Teams",
+    "description": "Develop practical leadership skills for motivating teams, delegating effectively, planning ahead, and improving engineering delivery.",
+    "icon": "BookOpen",
+    "color": "from-purple-500 to-blue-500",
+    "difficulty": "Beginner",
+    "topics": ["Fundamentals"],
+    "module_path": "/content/leadership"
+  },
+    {
+    "id": 24,
     "title": "Python Project Bootcamp For Automation, Web Apps, and Data",
     "description": "Build Python skills through project-based practice in automation, web applications, APIs, and data workflows.",
     "icon": "BookOpen",
@@ -239,7 +249,7 @@
     "module_path": "/content/python"
   },
   {
-    "id": 40,
+    "id": 25,
     "title": "React and Next.js Fullstack Development With Redux",
     "description": "Build modern React and Next.js applications with routing, data fetching, full-stack rendering, and Redux state management.",
     "icon": "MousePointer",
@@ -249,7 +259,7 @@
     "module_path": "/content/react"
   },
   {
-    "id": 41,
+    "id": 26,
     "title": "Software Design Principles and Large-Scale System Architecture",
     "description": "Learn SOLID principles, architecture requirements, API design, and scalable system patterns for maintainable software.",
     "icon": "BookOpen",
@@ -259,7 +269,7 @@
     "module_path": "/content/system-design"
   },
   {
-    "id": 42,
+    "id": 27,
     "title": "TypeScript For Safer Frontend and Backend Development",
     "description": "Use TypeScript's core and advanced type features to write safer, more maintainable frontend and backend code.",
     "icon": "BookOpen",
@@ -269,13 +279,13 @@
     "module_path": "/content/typescript"
   },
   {
-    "id": 43,
-    "title": "Full-Stack Web Development Bootcamp Essentials",
-    "description": "Learn end-to-end web development by building responsive interfaces, backend APIs, and database-backed applications.",
-    "icon": "BookOpen",
-    "color": "from-green-500 to-emerald-500",
-    "difficulty": "Beginner",
-    "topics": ["Frontend", "Backend", "Database", "Framework"],
-    "module_path": "/content/web-development"
+    "id": 28,
+    "title": "UI Styling With MUI Customization and Tailwind CSS",
+    "description": "Build practical UI styling skills with MUI's component-driven system and Tailwind's utility-first CSS.",
+    "icon": "MousePointer",
+    "color": "from-teal-500 to-cyan-500",
+    "difficulty": "Intermediate",
+    "topics": ["Frontend", "Framework"],
+    "module_path": "/content/front-end-ui-component-library"
   }
 ]
