@@ -1,4 +1,3 @@
-<!--  Module Title -->
 # TypeScript For Safer Frontend and Backend Development
 
 **Difficulty** : Beginner
